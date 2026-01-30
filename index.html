@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="assets/logoMenorDo.png">
+  <title>SoftDo - Lista de Tarefas</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <img src="assets/logoMenorDo.png" alt="SoftDo logo" class="logo" /> 
+    <h1>Soft<span>Do</span></h1>
+  </div>
+</header>
+
+<main class="container">
+<section class="hero">
+  <p class="stats" id="statsText"></p>
+<div class="divider"></div>
+  <img src="assets/logoMaiorDo.png" alt="Ilustração SoftDo">
+</section>
+
+  <section class="form-section">
+    <h2>Nova tarefa</h2>
+
+    <form id="taskForm">
+      <input type="text" id="titulo" placeholder="Título" required />
+      <textarea id="descricao" placeholder="Descrição" required></textarea>
+
+      <button type="submit">Adicionar</button>
+    </form>
+  </section>
+
+  <section class="list-section">
+    <h2>Minhas tarefas</h2>
+    <div id="taskList" class="task-list"></div>
+  </section>
+
+</main>
+
+<footer>
+<footer>
+  <p>
+    SoftDo © 2026 — <br>
+    <a href="https://github.com/victoriaingrid685-arch" target="_blank">GitHub</a> •
+    <a href="https://www.linkedin.com/in/victoriaingrid-tech/" target="_blank">LinkedIn</a>
+  </p>
+</footer>
+</footer>
+
+<div class="modal-overlay hidden" id="modalOverlay">
+  <div class="modal">
+    <h3>Confirmar exclusão</h3>
+    <p id="modalText"></p>
+
+    <div class="modal-actions">
+      <button id="cancelBtn">Cancelar</button>
+      <button id="confirmBtn" class="danger">Excluir</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
